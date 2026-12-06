@@ -14,4 +14,4 @@ void main()
     vec4 textureColor = texture2D(uTexture, vUv);
     textureColor.rgb *= vElevation * 2.0 + 0.5;
     gl_FragColor = vec4(vUv, 1.0, 1.0);
-}
+} // fragment shaders ncolor vec 4 why?
